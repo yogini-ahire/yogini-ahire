@@ -9,7 +9,7 @@
 ## `$ whoami`
 
 <p align="center">
-  <img src="assets/yogini-terminal.svg" alt="Terminal introduction: Yogini Ahire, Computer Science Student at Pimpri Chinchwad University, focused on software development, data analytics, and problem solving." width="100%" />
+  <img src="yogini-terminal.svg" alt="Terminal introduction: Yogini Ahire, Computer Science Student at Pimpri Chinchwad University, focused on software development, data analytics, and problem solving." width="100%" />
 </p>
 
 <p align="center">
@@ -30,17 +30,17 @@ Hi, I’m Yogini Ahire, a Computer Science student passionate about software dev
   <tbody>
     <tr>
       <td width="33%" valign="top">
-        <p align="center"><img src="assets/build-software.svg" alt="Code editor and connected software modules" width="100%" /></p>
+        <p align="center"><img src="build-software.svg" alt="Code editor and connected software modules" width="100%" /></p>
         <h3>Software Development</h3>
         <p>Practical software projects<br />Problem solving<br />Full stack development <em>(area of interest)</em></p>
       </td>
       <td width="33%" valign="top">
-        <p align="center"><img src="assets/build-data.svg" alt="Data chart with bars and a rising trend line" width="100%" /></p>
+        <p align="center"><img src="build-data.svg" alt="Data chart with bars and a rising trend line" width="100%" /></p>
         <h3>Data &amp; Analytics</h3>
         <p>Data analytics<br />Database management <em>(area of interest)</em></p>
       </td>
       <td width="33%" valign="top">
-        <p align="center"><img src="assets/build-iot.svg" alt="Sensor module connected to an information display" width="100%" /></p>
+        <p align="center"><img src="build-iot.svg" alt="Sensor module connected to an information display" width="100%" /></p>
         <h3>IoT Projects</h3>
         <p>Arduino<br />Gas sensing<br />Temperature and humidity monitoring<br />LCD display</p>
       </td>
@@ -53,7 +53,7 @@ Hi, I’m Yogini Ahire, a Computer Science student passionate about software dev
 ### 01 · FlowRecover — Dependency-Aware Failed Workflow Recovery System
 
 <p align="center">
-  <img src="assets/project-flowrecover.svg" alt="Illustrative workflow recovery concept showing a failed task, affected-task analysis, and selective retry" width="100%" />
+  <img src="project-flowrecover.svg" alt="Illustrative workflow recovery concept showing a failed task, affected-task analysis, and selective retry" width="100%" />
 </p>
 
 `INDIVIDUAL PROJECT`
@@ -69,7 +69,7 @@ Detects failed workflow tasks, analyses task dependencies, identifies affected t
 ### 02 · Gobardhan Biogas Monitoring System
 
 <p align="center">
-  <img src="assets/project-gobardhan.svg" alt="Illustrative biogas plant monitoring concept with sensing, an LCD display, and Admin and Plant web modules" width="100%" />
+  <img src="project-gobardhan.svg" alt="Illustrative biogas plant monitoring concept with sensing, an LCD display, and Admin and Plant web modules" width="100%" />
 </p>
 
 `INDIVIDUAL PROJECT`
