@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title desc">
+  <title id="title">Yogini Ahire terminal introduction</title>
+  <desc id="desc">A terminal window listing Yogini Ahire’s name, student role, education, focus areas, and interests.</desc>
+  <defs>
+    <linearGradient id="terminalBg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#211820"/>
+      <stop offset="1" stop-color="#351522"/>
+    </linearGradient>
+    <linearGradient id="terminalBar" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#542238"/>
+      <stop offset="1" stop-color="#351522"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="996" height="486" rx="18" fill="url(#terminalBg)" stroke="#9B526D" stroke-opacity=".72" stroke-width="2"/>
+  <path d="M20 2H980A18 18 0 0 1 998 20V66H2V20A18 18 0 0 1 20 2Z" fill="url(#terminalBar)"/>
+  <circle cx="34" cy="34" r="7" fill="#E8D5DC" fill-opacity=".88"/>
+  <circle cx="59" cy="34" r="7" fill="#9B526D"/>
+  <circle cx="84" cy="34" r="7" fill="#E8D5DC" fill-opacity=".55"/>
+  <text x="500" y="43" text-anchor="middle" fill="#FAF7F2" font-family="Consolas, 'Courier New', monospace" font-size="28">yogini@profile:~$ whoami</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="34">
+    <text x="54" y="126" fill="#E8D5DC">name:</text>
+    <text x="250" y="126" fill="#FAF7F2">Yogini Ahire</text>
+    <text x="54" y="176" fill="#E8D5DC">role:</text>
+    <text x="250" y="176" fill="#FAF7F2">Computer Science Student</text>
+    <text x="54" y="226" fill="#E8D5DC">education:</text>
+    <text x="250" y="226" fill="#FAF7F2">B.Tech Computer Science</text>
+    <text x="250" y="266" fill="#FAF7F2">Pimpri Chinchwad University, Pune</text>
+    <text x="54" y="316" fill="#E8D5DC">focus:</text>
+    <text x="250" y="316" fill="#FAF7F2">Software Development</text>
+    <text x="250" y="354" fill="#FAF7F2">Data Analytics · Problem Solving</text>
+    <text x="54" y="404" fill="#E8D5DC">interests:</text>
+    <text x="250" y="404" fill="#FAF7F2">Building practical software projects</text>
+    <text x="250" y="444" fill="#FAF7F2">Exploring new technologies</text>
+  </g>
+  <path d="M796 432v14" stroke="#E8D5DC" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+</svg>
+

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" role="img" aria-labelledby="title desc">
+  <title id="title">Data and analytics illustration</title>
+  <desc id="desc">Rose bars and a rising data line inside a burgundy chart panel.</desc>
+  <defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#351522"/><stop offset="1" stop-color="#542238"/></linearGradient></defs>
+  <rect x="2" y="2" width="596" height="216" rx="18" fill="url(#card)" stroke="#9B526D" stroke-opacity=".65"/>
+  <rect x="44" y="25" width="512" height="170" rx="12" fill="#211820" stroke="#9B526D" stroke-opacity=".65"/>
+  <g stroke="#E8D5DC" stroke-opacity=".15" stroke-width="1"><path d="M72 65H530M72 105H530M72 145H530"/><path d="M150 42V176M245 42V176M340 42V176M435 42V176"/></g>
+  <path d="M100 163V130H150V163ZM190 163V104H240V163ZM280 163V82H330V163ZM370 163V58H420V163ZM460 163V43H510V163Z" fill="#9B526D" fill-opacity=".8"/>
+  <path d="M104 119L204 95L294 107L394 68L494 54" fill="none" stroke="#FAF7F2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#E8D5DC"><circle cx="104" cy="119" r="6"/><circle cx="204" cy="95" r="6"/><circle cx="294" cy="107" r="6"/><circle cx="394" cy="68" r="6"/><circle cx="494" cy="54" r="6"/></g>
+</svg>

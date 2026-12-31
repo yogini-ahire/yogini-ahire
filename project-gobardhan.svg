@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Gobardhan biogas monitoring concept</title>
+  <desc id="desc">An illustrative biogas plant connected to sensing, an LCD readout, and Admin and Plant web modules.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211820"/><stop offset="1" stop-color="#351522"/></linearGradient></defs>
+  <rect x="2" y="2" width="996" height="256" rx="18" fill="url(#bg)" stroke="#9B526D" stroke-opacity=".72" stroke-width="2"/>
+  <text x="38" y="42" fill="#E8D5DC" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">BIOGAS PLANT MONITORING · CONCEPT</text>
+  <g stroke="#E8D5DC" stroke-width="3" fill="#542238">
+    <path d="M60 168V119Q60 80 114 80Q168 80 168 119V168Z"/><path d="M72 168H156M82 80Q114 48 146 80" fill="none"/>
+    <path d="M99 63Q114 48 129 63M91 51Q114 27 137 51" fill="none" stroke-linecap="round"/>
+  </g>
+  <g fill="#E8D5DC"><circle cx="92" cy="124" r="6"/><circle cx="114" cy="139" r="6"/><circle cx="138" cy="116" r="6"/></g>
+  <text x="114" y="202" text-anchor="middle" fill="#FAF7F2" font-family="Arial, Helvetica, sans-serif" font-size="16">BIOGAS UNIT</text>
+  <path d="M181 127H260M404 127H471M632 127H700" stroke="#C77B9B" stroke-width="4" stroke-dasharray="8 8"/>
+  <g fill="#E8D5DC"><circle cx="185" cy="127" r="6"/><circle cx="400" cy="127" r="6"/><circle cx="628" cy="127" r="6"/><circle cx="696" cy="127" r="6"/></g>
+  <rect x="265" y="76" width="140" height="105" rx="14" fill="#542238" stroke="#E8D5DC" stroke-width="3"/>
+  <rect x="284" y="95" width="102" height="50" rx="5" fill="#211820" stroke="#9B526D" stroke-width="2"/>
+  <path d="M298 130V117M315 130V108M332 130V121M349 130V103M366 130V113" stroke="#E8D5DC" stroke-width="6" stroke-linecap="round"/>
+  <text x="335" y="166" text-anchor="middle" fill="#FAF7F2" font-family="Arial, Helvetica, sans-serif" font-size="15">LCD DISPLAY</text>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle"><rect x="706" y="75" width="118" height="106" rx="14" fill="#542238" stroke="#9B526D" stroke-width="2"/><text x="765" y="122" fill="#FAF7F2" font-size="20" font-weight="700">ADMIN</text><text x="765" y="151" fill="#E8D5DC" font-size="15">web module</text><rect x="850" y="75" width="118" height="106" rx="14" fill="#542238" stroke="#9B526D" stroke-width="2"/><text x="909" y="122" fill="#FAF7F2" font-size="20" font-weight="700">PLANT</text><text x="909" y="151" fill="#E8D5DC" font-size="15">web module</text></g>
+</svg>
